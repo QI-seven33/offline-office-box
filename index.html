@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>离线办公盒子 · 本地处理表格/改名/图片/PDF 的工具</title>
+<style>
+:root{color-scheme:dark}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;background:#0b1220;color:#e5eefc;line-height:1.7}
+.wrap{max-width:1060px;margin:0 auto;padding:48px 20px 72px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+.tag{display:inline-block;background:#13294b;color:#7cc4ff;padding:4px 12px;border-radius:999px;font-size:13px;border:1px solid #244a7c}
+h1{font-size:40px;line-height:1.2;margin:16px 0 14px}p.sub{color:#a9bdd9;font-size:17px;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 14px}
+a.btn{display:inline-block;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px;font-size:16px}
+a.primary{background:#2b7cff;color:#fff}a.ghost{background:#142238;color:#cfe2ff;border:1px solid #2a436b}
+img.cover{width:100%;border-radius:14px;border:1px solid #223554;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:36px 0}
+.card{background:#111c31;border:1px solid #213454;border-radius:12px;padding:18px}
+.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:#9eb2d2;font-size:14px}
+.note{background:#13233c;border:1px solid #26466f;border-radius:12px;padding:18px 22px;margin:24px 0;color:#c8dbf7;font-size:14px}
+a{color:#7cc4ff}ul{color:#b9cbe6;padding-left:20px}footer{color:#7f93b3;font-size:13px;margin-top:36px}
+code{background:#142238;padding:2px 6px;border-radius:4px}
+</style>
+</head>
+<body><div class="wrap">
+<section class="hero">
+<div>
+<span class="tag">单文件 HTML · 完全离线 · 不上传文件</span>
+<h1>离线办公盒子</h1>
+<p class="sub">把表格合并、按列拆分、去重清洗、批量改名、图片压缩、PDF 合并与提页 6 个高频办公工具塞进一个本地 HTML 文件。双击用 Chrome / Edge 打开就能用，内置 CSP 禁网策略。</p>
+<div class="btns">
+<a class="btn primary" href="./trial/" target="_blank" rel="noopener">在线打开免费体验版 →</a>
+<a class="btn ghost" href="./downloads/trial.zip" download>下载体验版 ZIP</a>
+</div>
+<div style="font-size:13px;color:#8fa6c9">无需安装、无账号注册、不联网请求。体验版包含全部 6 个模块，仅限制单次处理文件数/行数。</div>
+</div>
+<div><img class="cover" src="./assets/cover.png" alt="离线办公盒子界面"></div>
+</section>
+
+<div class="grid">
+<div class="card"><h3>表格合并 / 拆分</h3><p>支持 xlsx、xls、csv 混选，GB18030 中文 CSV 自动兼容；按列拆成多文件 ZIP 或多工作表。</p></div>
+<div class="card"><h3>去重清洗与批量改名</h3><p>按选定列去重、空格换行清理、全角转半角；批量加规则/编号/前后缀，附对照表 CSV 可还原。</p></div>
+<div class="card"><h3>图片压缩与 PDF 工具</h3><p>JPG/PNG/WebP 本地缩放压缩打包；PDF 多文件合并、页码区间表达式提取。</p></div>
+<div class="card"><h3>为什么敢说“文件不出电脑”</h3><p>页面内置 <code>Content-Security-Policy</code>（<code>connect-src 'none'</code>），浏览器层面拦截所有网络请求，不是口头承诺。</p></div>
+</div>
+
+<div class="note" id="buy">
+<strong>体验版额度：</strong>单次合并最多 3 个文件（单文件最多 500 行）、批量改名最多 20 个、图片压缩最多 5 张、PDF 最多 4 个。处理更大量文件可用完整版。<br>
+<strong>完整版获取进度：</strong>首发定价 ¥19.9（无划线原价），面包多创作者审核流程进行中，购买链接审核通过后更新在本页与体验版“解锁完整版”按钮中。欢迎先 Star 或 Watch 本仓库关注上架进度。
+</div>
+
+<p>相关链接：
+<a href="https://github.com/QI-seven33/offline-office-box" target="_blank" rel="noopener">GitHub 仓库</a> ·
+<a href="https://juejin.cn/post/7724244067425386506" target="_blank" rel="noopener">技术实现文章（掘金）</a> ·
+<a href="https://github.com/QI-seven33" target="_blank" rel="noopener">作者主页</a>
+</p>
+<ul>
+<li>下载后解压，直接双击 <code>离线办公盒子-体验版.html</code> 即可离线使用。</li>
+<li>不支持带打开密码的加密 Office / PDF；WPS <code>.et</code> 文件请先在 WPS 中另存为 <code>.xlsx</code>。</li>
+<li>原文件不会被修改；批量改名输出新 ZIP 并附对照表 CSV。财务合同等重要数据处理后请自行复核。</li>
+</ul>
+<footer>离线办公盒子 v1.0 · 由软件工程作者与 AI 编程工具协作开发并经自动化测试验证</footer>
+</div></body></html>
