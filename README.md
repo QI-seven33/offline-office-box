@@ -8,7 +8,8 @@
 
 - **在线直接打开体验版（GitHub Pages）**：https://qi-seven33.github.io/offline-office-box/trial/
 - **下载离线体验版 HTML / ZIP**：https://github.com/QI-seven33/offline-office-box/releases/download/v1.0.0-trial/trial-v1.0.0.zip
-- **落地页与购买进度说明**：https://qi-seven33.github.io/offline-office-box/
+- **¥9.9 完整版直接购买（面包多）**：https://mbd.pub/o/bread/YZaZm51saQ==
+- **落地页**：https://qi-seven33.github.io/offline-office-box/
 - **开发过程与实现细节文章（掘金）**：https://juejin.cn/post/7724244067425386506
 
 下载 ZIP 解压后，双击里面的 `.html` 用 Chrome / Edge 即可离线使用，无需安装、无需注册。
