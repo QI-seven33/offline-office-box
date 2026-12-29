@@ -1,40 +1,33 @@
 # 离线办公盒子 Offline Office Box
 
-> **不联网、不上传文件、双击即用**：把 6 个高频办公工具塞进 1 个 HTML 文件。内置 CSP 网络禁闭（`connect-src 'none'`），浏览器层面物理禁止任何网络请求，涉密表格、合同、照片都能放心处理。
+纯本地、免安装、双击 HTML 即可运行的办公效率工具箱：Excel/CSV 表格合并拆分去重、文件批量重命名、图片批量压缩改尺寸、PDF 合并与页面提取。
 
-![离线办公盒子](assets/cover.png)
+**All file processing stays 100% on your local machine — no uploads, no server, no installation.** Works offline in Chrome or Edge.
 
-## 立即免费试用（不用下载也能先用）
+[![Cover](assets/cover.png)](https://mbd.pub/o/bread/YZaZm51saQ==)
 
-- **在线直接打开体验版（GitHub Pages）**：https://qi-seven33.github.io/offline-office-box/trial/
-- **下载离线体验版 HTML / ZIP**：https://github.com/QI-seven33/offline-office-box/releases/download/v1.0.0-trial/trial-v1.0.0.zip
-- **¥9.9 完整版直接购买（面包多）**：https://mbd.pub/o/bread/YZaZm51saQ==
-- **落地页**：https://qi-seven33.github.io/offline-office-box/
-- **开发过程与实现细节文章（掘金）**：https://juejin.cn/post/7724244067425386506
+## 获取与下载
 
-下载 ZIP 解压后，双击里面的 `.html` 用 Chrome / Edge 即可离线使用，无需安装、无需注册。
+- **免费在线体验版（浏览器直接打开，无需下载）**：https://qi-seven33.github.io/offline-office-box/trial/
+- **9.9 元完整版（不限量、纯本地 ZIP + 6 页说明书）**：https://mbd.pub/o/bread/YZaZm51saQ==
+- **1 元体验版（轻量额度限制，用于尝鲜）**：https://mbd.pub/o/bread/YZaZm51vZg==
 
-## 6 个模块解决什么
+## 功能一览
 
-| 模块 | 能干什么 | 体验版额度 | 完整版 |
-| --- | --- | --- | --- |
-| 表格合并 | xlsx / xls / csv 混选合并，GB18030 乱码自动回退，列并集对齐、来源列，导出 XLSX / 带 BOM CSV | 最多 3 个文件、每文件 500 行 | 不限 |
-| 按列拆分 | 按某列拆成多个 XLSX ZIP、CSV ZIP 或多工作表 XLSX | 同上 | 不限 |
-| 去重清洗 | 按指定列去重（保留首/末条）、去空格换行、全角转半角、忽略大小写 | 同上 | 不限 |
-| 批量改名 | 前缀/后缀/编号补零/查找替换/非法字符清理，输出 ZIP 附对照表 CSV，不改原文件 | 最多 20 个文件 | 不限 |
-| 图片压缩 | JPG / PNG / WebP 批量缩放、调画质、对比体积、打包 ZIP | 最多 5 张 | 不限 |
-| PDF 合并/提页 | 多份 PDF 合并成一份，按 `1-3,5` 表达式提取页码 | 最多 4 个 PDF | 不限 |
+- **表格处理**：多个 Excel (.xlsx) / CSV 合并为一个文件、按列拆分、去重、数据清洗预览与导出。
+- **批量改名**：按前缀、序号、替换规则批量重命名文件并导出改名清单。
+- **图片工具**：JPG/PNG/WebP 批量压缩与尺寸调整，纯本地计算，不上传隐私图片。
+- **PDF 工具**：多份 PDF 合并、指定页码提取，生成新文件不改动原件。
 
-## 真实界面截图
+> 边界说明：不支持 `.et` 加密表格及带密码保护的加密文件；压缩率取决于原图质量；本仓库为产品与说明展示页，完整可执行单文件在上方购买页交付。
 
-![表格合并](assets/ui-merge.png)
-![批量改名](assets/ui-rename.png)
-![PDF 工具](assets/ui-pdf.png)
+## 真实运行截图
 
-## 完整版与授权
+### 1. 表格合并（示例：3 个门店表合并 87 行）
+![表格合并](assets/run_1_merge.png)
 
-完整版解除上表所有额度限制，首发价 **¥19.9**。面包多创作者审核正在走流程，上架后购买链接会同步更新到落地页与本仓库。
+### 2. 文件批量重命名
+![批量改名](assets/run_2_rename.png)
 
----
-
-**隐私承诺**：所有计算都在你本机浏览器内完成，页面 CSP 已声明 `default-src 'self'; script-src 'unsafe-inline' blob:; connect-src 'none'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'`（体验版为内联单文件写法），断开 Wi-Fi 也一样能用。
+### 3. PDF 合并工具
+![PDF合并](assets/run_3_pdf.png)
