@@ -8,6 +8,7 @@
 
 ## 获取与下载
 
+- **下载体验版压缩包（GitHub Release 直接下载）**：https://github.com/QI-seven33/offline-office-box/releases/download/v1.0.0/OfflineOfficeBox_Trial_v1.0.0.zip
 - **免费在线体验版（浏览器直接打开，无需下载）**：https://qi-seven33.github.io/offline-office-box/trial/
 - **9.9 元完整版（不限量、纯本地 ZIP + 6 页说明书）**：https://mbd.pub/o/bread/YZaZm51saQ==
 - **1 元体验版（轻量额度限制，用于尝鲜）**：https://mbd.pub/o/bread/YZaZm51vZg==
