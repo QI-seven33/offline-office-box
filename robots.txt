@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qi-seven33.github.io/offline-office-box/sitemap.xml

@@ -32,3 +32,10 @@
 
 ### 3. PDF 合并工具
 ![PDF合并](assets/run_3_pdf.png)
+
+## 免费在线工具（无需下载，纯本地浏览器处理）
+
+- [Excel 多表合并在线工具](https://qi-seven33.github.io/offline-office-box/excel-merge/)
+- [文件批量重命名在线工具](https://qi-seven33.github.io/offline-office-box/batch-rename/)
+- [图片批量压缩改尺寸在线工具](https://qi-seven33.github.io/offline-office-box/image-compress/)
+- [PDF 合并与页码提取在线工具](https://qi-seven33.github.io/offline-office-box/pdf-tools/)
